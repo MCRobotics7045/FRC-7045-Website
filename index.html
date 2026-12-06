@@ -113,7 +113,7 @@
         <div class="container mx-auto flex justify-between items-center px-4">
             <a href="#" onclick="showPage('home'); return false;" class="flex items-center space-x-3 group">
                 <img 
-                    src="https://mcrobotics7045.github.io/FRC-7045-Website/images/mc-only.png" 
+                    src="images/mc-only.png" 
                     alt="MC Logo" 
                     class="w-12 md:w-16 h-12 md:h-16 object-contain"
                 />
@@ -133,7 +133,7 @@
                 <div id="dropdown-menu" class="dropdown-menu absolute right-0 mt-2 w-48 bg-white text-blue-800 rounded-md shadow-lg py-2 z-10">
                     <a href="#" class="block px-4 py-2 hover:bg-sky-100 rounded-md transition duration-200" onclick="showPage('home'); toggleDropdown(); return false;">Home</a>
                     <a href="#" class="block px-4 py-2 hover:bg-sky-100 rounded-md transition duration-200" onclick="showPage('about'); toggleDropdown(); return false;">About The Team</a>
-                 <!--   <a href="#" class="block px-4 py-2 hover:bg-sky-100 rounded-md transition duration-200" onclick="showPage('robots'); toggleDropdown(); return false;">Our Robots</a> -->
+                    <a href="#" class="block px-4 py-2 hover:bg-sky-100 rounded-md transition duration-200" onclick="showPage('robots'); toggleDropdown(); return false;">Our Robots</a>
                     <a href="#" class="block px-4 py-2 hover:bg-sky-100 rounded-md transition duration-200" onclick="showPage('outreach'); toggleDropdown(); return false;">Outreach</a>
                     <a href="#" class="block px-4 py-2 hover:bg-sky-100 rounded-md transition duration-200" onclick="showPage('fundraiser'); toggleDropdown(); return false;">Support</a>
                 </div>
@@ -143,7 +143,7 @@
                 <ul class="flex space-x-6">
                     <li><a href="#" class="text-white hover:text-sky-300 transition duration-300 text-lg font-medium rounded-md p-2" onclick="showPage('home'); return false;">Home</a></li>
                     <li><a href="#" class="text-white hover:text-sky-300 transition duration-300 text-lg font-medium rounded-md p-2" onclick="showPage('about'); return false;">About</a></li>
-                    <!-- <li><a href="#" class="text-white hover:text-sky-300 transition duration-300 text-lg font-medium rounded-md p-2" onclick="showPage('robots'); toggleDropdown(); return false;">Our Robots</a></li>-->
+                    <li><a href="#" class="text-white hover:text-sky-300 transition duration-300 text-lg font-medium rounded-md p-2" onclick="showPage('robots'); return false;">Our Robots</a></li>
                     <li><a href="#" class="text-white hover:text-sky-300 transition duration-300 text-lg font-medium rounded-md p-2" onclick="showPage('outreach'); return false;">Outreach</a></li>
                     <li><a href="#" class="text-white hover:text-sky-300 transition duration-300 text-lg font-medium rounded-md p-2" onclick="showPage('fundraiser'); return false;">Support</a></li>
                 </ul>
@@ -159,7 +159,7 @@
         <div class="flex flex-col gap-8 items-start">
             
             <div class="flex justify-center w-full">
-                <img src="https://mcrobotics7045.github.io/FRC-7045-Website/images/teampic.jpeg"
+                <img src="images/teampic.jpeg"
                     alt="FRC 7045 Team Members"
                     class="rounded-lg shadow-lg h-auto max-h-[500px] object-cover object-bottom max-w-[1200px] max-w-full">
             </div>
@@ -168,8 +168,8 @@
     
                 <div id="countdown"
                     class="bg-blue-800 text-white rounded-lg shadow-md p-6 flex flex-col float-right w-full sm:w-2/3 md:w-1/2 lg:w-5/12 ml-4 mb-4">
-                    <p class="text-xl md:text-3xl font-semibold mb-1 text-center">Kick Off Day</p>
-                    <p class="text-sm md:text-xl uppercase tracking-wide mb-2 text-center">Next Event In:</p>
+                    <p class="text-xl md:text-3xl font-semibold mb-1 text-center">2027 BIOCORE Kickoff</p>
+                    <p class="text-sm md:text-xl uppercase tracking-wide mb-2 text-center">Saturday, January 9, 2027</p>
                     
                     <div class="flex-grow flex items-center justify-center">
                         <p id="countdown-timer" class="text-2xl sm:text-4xl md:text-6xl font-extrabold text-center">—</p>
@@ -192,8 +192,8 @@
     
         <div class="mt-8 text-center">
             <button class="bg-sky-500 hover:bg-sky-600 text-white font-bold py-3 px-6 rounded-full shadow-lg transition duration-300 transform hover:scale-105"
-                    onclick="showPage('current-project'); return false;">
-            See Our Current Robot
+                    onclick="showPage('robots'); return false;">
+            See Our Robots
             </button>
         </div> 
     </section>
@@ -207,7 +207,7 @@
         
         <div class="text-gray-700 leading-relaxed">
             
-            <img src="https://mcrobotics7045.github.io/FRC-7045-Website/images/Robot%20Pics/202404.jpg" 
+            <img src="images/Robot%20Pics/202404.jpg" 
                  alt="FRC 7045 Team Working" 
                  class="rounded-lg shadow-lg float-right w-full md:w-1/2 lg:w-1/3 ml-4 mb-4 h-auto max-h-[550px] object-cover object-top"
             >
@@ -235,157 +235,61 @@
         
         
       <section id="robots-page" class="content-section bg-white p-8 rounded-lg shadow-md mb-8">
-        <h2 class="text-4xl font-bold text-blue-600 mb-12 text-center">
+        <h2 class="text-4xl font-extrabold text-blue-800 mb-12 text-center">
             Our Robots Over the Years
         </h2>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
+            <div class="bg-blue-50 rounded-lg shadow-md p-6 md:col-span-2 border-l-4 border-blue-800">
+                <h3 class="text-2xl font-bold text-blue-800 mb-2">2026 – REBUILT</h3>
+                <p class="text-gray-700 mb-2">We finished the season with an official record of 27–18.</p>
+                <p class="text-gray-600 text-sm">Full robot write-up and photos coming soon.</p>
+            </div>
+
             <div class="bg-blue-50 rounded-lg shadow-md flex overflow-hidden md:col-span-2">
-            <div class="w-1/3 flex items-center justify-center">
-                <img
-                src="https://mcrobotics7045.github.io/FRC-7045-Website/images/Robot%20Pics/202503.jpg"
-                alt="2025 Reefscape Robot"
-                class="object-cover w-full h-full"
-                />
-            </div>
-            <div class="w-2/3 p-4 flex flex-col justify-between">
-                <h3 class="text-2xl font-bold text-blue-600 text-center mb-2">2025 – Reefscape</h3>
-                <p class="text-gray-700 flex-grow">Designed to place PVC “coral” on purple rods and claw green “algae” balls.</p>
-                <p class="text-gray-600 text-sm">Events: 4 | Awards: 0</p>
-                <button
-                class="mt-4 self-center bg-sky-500 hover:bg-sky-600 text-white font-semibold py-2 px-4 rounded"
-                onclick="showPage('reefscape');"
-                >
-                Robot Info
-                </button>
-            </div>
+                <div class="w-1/3"><img src="images/Robot%20Pics/202503.jpg" alt="2025 Reefscape robot, Dory" class="object-cover w-full h-full"/></div>
+                <div class="w-2/3 p-5 flex flex-col">
+                    <h3 class="text-2xl font-bold text-blue-800 mb-2">2025 – Reefscape</h3>
+                    <p class="text-gray-700 flex-grow">Our robot "Dory" placed PVC "coral" on the reef with an elevator-mounted roller and knocked green "algae" balls free with swing arms.</p>
+                    <p class="text-gray-600 text-sm mt-2">Events: 4 | Awards: 0</p>
+                    <button class="mt-4 self-start bg-sky-500 hover:bg-sky-600 text-white font-semibold py-2 px-4 rounded" onclick="showPage('reefscape');">Robot Info</button>
+                </div>
             </div>
 
-            <div class="bg-blue-50 rounded-lg shadow-md flex overflow-hidden">
-            <div class="w-1/3 flex items-center justify-center">
-                <img
-                src="https://mcrobotics7045.github.io/FRC-7045-Website/images/Robot%20Pics/202401.jpg"
-                alt="2025 Reefscape Robot"
-                class="object-cover w-full h-full"
-                />
-            </div>
-            <div class="w-2/3 p-4 flex flex-col justify-between">
-                <h3 class="text-xl font-bold text-blue-600 text-center mb-2">2024 – Crescendo</h3>
-                <p class="text-gray-700 flex-grow mb-2">Engineered for precise piece handling in the “Charged Up” challenge.</p>
-                <p class="text-gray-600 text-sm">Events: 5 | Awards: 0</p>
-                <button
-                class="mt-4 self-center bg-sky-500 hover:bg-sky-600 text-white font-semibold py-1 px-3 rounded"
-                onclick="showPage('crescendo');"
-                >
-                Robot Info
-                </button>
-            </div>
+            <div class="bg-blue-50 rounded-lg shadow-md flex overflow-hidden md:col-span-2">
+                <div class="w-1/3"><img src="images/Robot%20Pics/202401.jpg" alt="2024 Crescendo robot" class="object-cover w-full h-full"/></div>
+                <div class="w-2/3 p-5 flex flex-col">
+                    <h3 class="text-2xl font-bold text-blue-800 mb-2">2024 – Crescendo</h3>
+                    <p class="text-gray-700 flex-grow">Built to pick up foam "notes" and score them in the speaker and amp, then climb the stage chain at the end of the match.</p>
+                    <p class="text-gray-600 text-sm mt-2">Events: 5 | Awards: 0</p>
+                </div>
             </div>
 
-            <div class="bg-blue-50 rounded-lg shadow-md flex overflow-hidden">
-            <div class="w-1/3 flex items-center justify-center">
-                <img
-                src="https://mcrobotics7045.github.io/FRC-7045-Website/images/chargedup2023.jpg"
-                alt="2023 Charged Up Robot"
-                class="object-cover w-full h-full"
-                />
-            </div>
-            <div class="w-2/3 p-4 flex flex-col justify-between">
-                <h3 class="text-xl font-bold text-blue-600 text-center mb-2">2023 – Charged Up</h3>
-                <p class="text-gray-700 flex-grow mb-2">Built to charge batteries and climb the community’s substation.</p>
+            <div class="bg-blue-50 rounded-lg shadow-md p-5 border-l-4 border-blue-800">
+                <h3 class="text-xl font-bold text-blue-800 mb-2">2023 – Charged Up</h3>
+                <p class="text-gray-700 mb-2">Placed cones and cubes on the scoring grid and balanced on the charge station.</p>
                 <p class="text-gray-600 text-sm">Events: 3 | Awards: 3</p>
-                <button
-                class="mt-4 self-center bg-sky-500 hover:bg-sky-600 text-white font-semibold py-1 px-3 rounded"
-                onclick="showPage('chargedup');"
-                >
-                Robot Info
-                </button>
             </div>
-            </div>
-
-            <div class="bg-blue-50 rounded-lg shadow-md flex overflow-hidden">
-            <div class="w-1/3 flex items-center justify-center">
-                <img
-                src="https://mcrobotics7045.github.io/FRC-7045-Website/images/rapidreact2022.jpg"
-                alt="2022 Rapid React Robot"
-                class="object-cover w-full h-full"
-                />
-            </div>
-            <div class="w-2/3 p-4 flex flex-col justify-between">
-                <h3 class="text-xl font-bold text-blue-600 text-center mb-2">2022 – Rapid React</h3>
-                <p class="text-gray-700 flex-grow mb-2">Specialized in shooting cargo and traversing tarmacs.</p>
+            <div class="bg-blue-50 rounded-lg shadow-md p-5 border-l-4 border-blue-800">
+                <h3 class="text-xl font-bold text-blue-800 mb-2">2022 – Rapid React</h3>
+                <p class="text-gray-700 mb-2">Shot cargo balls into the central hub and climbed the hangar bars.</p>
                 <p class="text-gray-600 text-sm">Events: 3 | Awards: 1</p>
-                <button
-                class="mt-4 self-center bg-sky-500 hover:bg-sky-600 text-white font-semibold py-1 px-3 rounded"
-                onclick="showPage('rapidreact');"
-                >
-                Robot Info
-                </button>
             </div>
-            </div>
-
-            <div class="bg-blue-50 rounded-lg shadow-md flex overflow-hidden">
-            <div class="w-1/3 flex items-center justify-center">
-                <img
-                src="https://mcrobotics7045.github.io/FRC-7045-Website/images/infinitercharge2021.jpg"
-                alt="2021 Infinite Recharge Robot"
-                class="object-cover w-full h-full"
-                />
-            </div>
-            <div class="w-2/3 p-4 flex flex-col justify-between">
-                <h3 class="text-xl font-bold text-blue-600 text-center mb-2">2021 – Infinite Recharge</h3>
-                <p class="text-gray-700 flex-grow mb-2">Developed to capture and launch power cells efficiently.</p>
+            <div class="bg-blue-50 rounded-lg shadow-md p-5 border-l-4 border-blue-800">
+                <h3 class="text-xl font-bold text-blue-800 mb-2">2021 – Infinite Recharge at Home</h3>
+                <p class="text-gray-700 mb-2">Competed in the at-home skills challenges held during the pandemic, shooting power cells and running autonomous paths.</p>
                 <p class="text-gray-600 text-sm">Events: 0 | Awards: 0</p>
-                <button
-                class="mt-4 self-center bg-sky-500 hover:bg-sky-600 text-white font-semibold py-1 px-3 rounded"
-                onclick="showPage('infinitercharge');"
-                >
-                Robot Info
-                </button>
             </div>
-            </div>
-
-            <div class="bg-blue-50 rounded-lg shadow-md flex overflow-hidden">
-            <div class="w-1/3 flex items-center justify-center">
-                <img
-                src="https://mcrobotics7045.github.io/FRC-7045-Website/images/deepspace2019.jpg"
-                alt="2019 Deep Space Robot"
-                class="object-cover w-full h-full"
-                />
-            </div>
-            <div class="w-2/3 p-4 flex flex-col justify-between">
-                <h3 class="text-xl font-bold text-blue-600 text-center mb-2">2019 – Deep Space</h3>
-                <p class="text-gray-700 flex-grow mb-2">Capable of handling hatch panels and cargo in a lunar theme.</p>
+            <div class="bg-blue-50 rounded-lg shadow-md p-5 border-l-4 border-blue-800">
+                <h3 class="text-xl font-bold text-blue-800 mb-2">2019 – Deep Space</h3>
+                <p class="text-gray-700 mb-2">Handled hatch panels and cargo on the space-themed rocket and cargo ship.</p>
                 <p class="text-gray-600 text-sm">Events: 2 | Awards: 0</p>
-                <button
-                class="mt-4 self-center bg-sky-500 hover:bg-sky-600 text-white font-semibold py-1 px-3 rounded"
-                onclick="showPage('deepspace');"
-                >
-                Robot Info
-                </button>
             </div>
-            </div>
-
-            <div class="bg-blue-50 rounded-lg shadow-md flex overflow-hidden">
-            <div class="w-1/3 flex items-center justify-center">
-                <img
-                src="https://mcrobotics7045.github.io/FRC-7045-Website/images/powerup2018.jpg"
-                alt="2018 Power Up Robot"
-                class="object-cover w-full h-full"
-                />
-            </div>
-            <div class="w-2/3 p-4 flex flex-col justify-between">
-                <h3 class="text-xl font-bold text-blue-600 text-center mb-2">2018 – Power Up</h3>
-                <p class="text-gray-700 flex-grow mb-2">Built to stack and control power cubes for vault scoring.</p>
+            <div class="bg-blue-50 rounded-lg shadow-md p-5 border-l-4 border-blue-800">
+                <h3 class="text-xl font-bold text-blue-800 mb-2">2018 – Power Up</h3>
+                <p class="text-gray-700 mb-2">Our rookie season: stacked power cubes on the switch and scale.</p>
                 <p class="text-gray-600 text-sm">Events: 2 | Awards: 1</p>
-                <button
-                class="mt-4 self-center bg-sky-500 hover:bg-sky-600 text-white font-semibold py-1 px-3 rounded"
-                onclick="showPage('powerup');"
-                >
-                Robot Info
-                </button>
-            </div>
             </div>
 
         </div>
@@ -403,7 +307,7 @@
     <div class="space-y-8">
       <h3 class="text-2xl font-semibold text-blue-700">Game Overview</h3>
       <p class="leading-relaxed text-gray-700">
-        In 2025, our challenge was the ocean-themed game Reefscape. Robots needed to place 4″ PVC pipes (“Coral”) onto purple metal pylons (“Reef”), which were arranged in pentagon formations on both the left and right sides of the field’s center. They then removed green yoga balls (“Algae”) from the pylons and deposited them into an 8-foot-high net. In the final 20 seconds, robots could drive under the net, latch onto a dangling cage, and lift themselves clear of the floor—but we were unable to complete the climb.
+        In 2025, our challenge was the ocean-themed game Reefscape. Robots needed to place 4″ PVC pipes (“Coral”) onto purple metal pylons (“Reef”), which were arranged in pentagon formations on both the left and right sides of the field’s center. They then removed green yoga balls (“Algae”) from the pylons and deposited them into an 8-foot-high net. In the final 20 seconds, robots could drive under the net, latch onto a dangling cage, and lift themselves clear of the floor. We did not complete the climb this season.
       </p>
 
       <h3 class="text-2xl font-semibold text-blue-700">Elevator & Mechanisms</h3>
@@ -423,31 +327,31 @@
 
       <h3 class="text-2xl font-semibold text-blue-700">Drivetrain</h3>
       <p class="leading-relaxed text-gray-700">
-        The drivetrain features a 30″ square base built from 2″ hollow extrusion. We used swerve base SDS Mk4i modules ran off of Kraken x60 for drive and turn modules. We then used a 1/8 inch aluminum bellypan for the bottom.
+        The drivetrain features a 30″ square base built from 2″ hollow extrusion. It runs SDS MK4i swerve modules powered by Kraken X60 motors for both drive and steering, with a 1/8″ aluminum bellypan underneath.
       </p>
 
       <h3 class="text-2xl font-semibold text-blue-700">Electronics</h3>
       <p class="leading-relaxed text-gray-700">
-        Control is handled by a RoboRio paired with a Rev Robotics Power Distribution Hub, for power distribution, for vision and robot alignment we had an Orange Pi 5 with an Arducam OV9281 camera for detection,
+        A roboRIO handles control, and a REV Power Distribution Hub distributes power. For vision and alignment, an Orange Pi 5 runs an Arducam OV9281 camera.
       </p>
     </div>
 
     <div class="space-y-6">
       <div class="overflow-hidden rounded-lg shadow-md">
         <img
-          src="https://mcrobotics7045.github.io/FRC-7045-Website/images/Robot%20Pics/202501.jpg"
+          src="images/Robot%20Pics/202501.jpg"
           alt="Reefscape front view"
           class="w-full h-auto object-contain"
         />
       </div>
       <div class="overflow-hidden rounded-lg shadow-md">
         <img
-          src="https://mcrobotics7045.github.io/FRC-7045-Website/images/flipped.jpg"
+          src="images/flipped.jpg"
           alt="Reefscape flipped view"
           class="w-full h-auto object-contain"
         />
         <p class="mt-2 text-sm text-gray-600 text-center">
-          During a Important Playoff Match our Robot flipped on a Algee
+          During an important playoff match, our robot flipped on an algae ball.
         </p>
       </div>
     </div>
@@ -482,98 +386,22 @@
 
 
 
-        <section id="crescendo-page" class="content-section bg-white p-8 rounded-lg shadow-md mb-8">
-            <h2 class="text-4xl font-bold text-blue-600 mb-4 text-center">2024 – Crescendo</h2>
-            <p>[Crescendo 2024 content goes here]</p>
-            <div class="mt-6 text-center">
-                <button class="bg-sky-500 hover:bg-sky-600 text-white px-4 py-2 rounded" onclick="showPage('robots');">
-                ← Back to Robots
-                </button>
-            </div>
-        </section>
+        
 
-        <section id="chargedup-page" class="content-section bg-white p-8 rounded-lg shadow-md mb-8">
-            <h2 class="text-4xl font-bold text-blue-600 mb-4 text-center">2023 – Charged Up</h2>
-            <p>[Charged Up 2023 content goes here]</p>
-            <div class="mt-6 text-center">
-                <button class="bg-sky-500 hover:bg-sky-600 text-white px-4 py-2 rounded" onclick="showPage('robots');">
-                ← Back to Robots
-                </button>
-            </div>
-        </section>
+        
 
-        <section id="rapidreact-page" class="content-section bg-white p-8 rounded-lg shadow-md mb-8">
-            <h2 class="text-4xl font-bold text-blue-600 mb-4 text-center">2022 – Rapid React</h2>
-            <p>[Rapid React 2022 content goes here]</p>
-            <div class="mt-6 text-center">
-                <button class="bg-sky-500 hover:bg-sky-600 text-white px-4 py-2 rounded" onclick="showPage('robots');">
-                ← Back to Robots
-                </button>
-            </div>
-        </section>
+        
 
-        <section id="infinite-page" class="content-section bg-white p-8 rounded-lg shadow-md mb-8">
-            <h2 class="text-4xl font-bold text-blue-600 mb-4 text-center">2021 – Infinite Recharge</h2>
-            <p>[Infinite Recharge 2021 content goes here]</p>
-            <div class="mt-6 text-center">
-                <button class="bg-sky-500 hover:bg-sky-600 text-white px-4 py-2 rounded" onclick="showPage('robots');">
-                ← Back to Robots
-                </button>
-            </div>
-        </section>
+        
 
-        <section id="deepspace-page" class="content-section bg-white p-8 rounded-lg shadow-md mb-8">
-            <h2 class="text-4xl font-bold text-blue-600 mb-4 text-center">2019 – Deep Space</h2>
-            <p>[Deep Space 2019 content goes here]</p>
-            <div class="mt-6 text-center">
-                <button class="bg-sky-500 hover:bg-sky-600 text-white px-4 py-2 rounded" onclick="showPage('robots');">
-                ← Back to Robots
-                </button>
-            </div>
-        </section>
+        
 
-        <section id="powerup-page" class="content-section bg-white p-8 rounded-lg shadow-md mb-8">
-            <h2 class="text-4xl font-bold text-blue-600 mb-4 text-center">2018 – Power Up</h2>
-            <p>[Power Up 2018 content goes here]</p>
-            <div class="mt-6 text-center">
-                <button class="bg-sky-500 hover:bg-sky-600 text-white px-4 py-2 rounded" onclick="showPage('robots');">
-                ← Back to Robots
-                </button>
-            </div>
-        </section>
+        
 
 
       
 
-        <section id="current-project-page" class="content-section bg-white p-8 rounded-lg shadow-md mb-8">
-            <h2 class="text-4xl font-extrabold text-blue-800 mb-6 text-center">Reefscape 2025 Robot: Dory</h2>
-            <div class="text-gray-700 leading-relaxed">
-                <p class="mb-4">
-                    Every year, FRC teams are challenged with a new game that requires designing, building, and programming a robot to perform specific tasks. Our current focus is preparing our lab for the upcoming FIRST Robotics Competition game, "Rebuilt".
-                </p>
-                <h3 class="text-2xl font-semibold text-blue-700 mb-3">Design & Development</h3>
-                <p class="mb-4">
-                    This year, our robot is designed to pick and place 4 inch PVC pipes (Known as Coral) onto purple rods (Known as the Reef) to score points. Our robot was also equipped with arms to claw green yoga balls (Known as Algee) from the reef structure to maxamize scoring.
-                </p>
-                <div class="grid md:grid-cols-2 gap-6 mb-6">
-                    <div>
-                        <img src="https://placehold.co/400x250/2b6cb0/ffffff?text=Robot+CAD" alt="Robot CAD Design" class="rounded-lg shadow-md max-w-full h-auto mb-4">
-                        <p class="text-sm text-gray-600 text-center">Computer-Aided Design (CAD) of our robot's chassis.</p>
-                    </div>
-                    <div>
-                        <img src="https://placehold.co/400x250/2b6cb0/ffffff?text=Robot+Assembly" alt="Robot Assembly in Progress" class="rounded-lg shadow-md max-w-full h-auto mb-4">
-                        <p class="text-sm text-gray-600 text-center">Assembly of our robot before our main event.</p>
-                    </div>
-                </div>
-                <h3 class="text-2xl font-semibold text-blue-700 mb-3">Programming & Testing</h3>
-                <p class="mb-4">
-                    Our software team devolped autonomous and teleoperated driving for the robot, using Java as our main programming language. We spent over 2 months working and tuning our Autonomous mode to perfect it during our matches.
-                </p>
-                <p class="mb-4">
-                    Follow our instagram to get updates on our progress throughout the season as we prepare for competitions and events!
-                </p>
-            </div>
-        </section>
+        
 
         <section id="outreach-page" class="content-section bg-white p-8 rounded-lg shadow-md mb-8">
             <h2 class="text-4xl font-extrabold text-blue-800 mb-6 text-center">
@@ -583,7 +411,7 @@
             <div class="text-gray-700 leading-relaxed space-y-6">
                 
                 <img 
-                    src="https://mcrobotics7045.github.io/FRC-7045-Website/images/StPat.png" 
+                    src="images/StPat.jpg" 
                     alt="FRC 7045 Students demonstrating robots at St. Patrick School"
                     class="rounded-lg shadow-lg float-right w-full md:w-1/2 ml-4 mb-4 h-auto max-h-[500px] object-cover object-center"
                 />
@@ -613,24 +441,24 @@
                 </ul>
 
                 <div class="pt-6">
-                    <h3 class="text-2xl font-semibold text-blue-700 mb-4">Our Mentored FLL Team</h3>
+                    <h3 class="text-2xl font-semibold text-blue-700 mb-4">Our Mentored FLL Teams</h3>
                     <div class="bg-blue-50 p-6 rounded-lg shadow-inner border-l-4 border-blue-700">
                         <h4 class="text-2xl font-bold text-blue-800 mb-3">
                             The Cyberlions
                         </h4>
                         <p class="mb-4">
-                            FRC 7045 is proud to mentor FIRST LEGO League (FLL) Challenge Team 72283, the Cyberlions, based out of Saint Patrick School in Chatham, NJ. We support their journey through the 2025-2026 UNEARTHED™ season!
+                            FRC 7045 is proud to mentor two FIRST LEGO League (FLL) Challenge teams at Saint Patrick School in Chatham, NJ: Team 72283, the Cyberlions, and our newest team, 77187. We support them through the 2026–2027 season!
                         </p>
                         <div class="grid grid-cols-2 gap-y-1 gap-x-4 text-sm">
                             <div>Team Name: Cyberlions</div>
-                            <div>Team Number: 72283</div>
+                            <div>Team Numbers: 72283 and 77187</div>
                             <div>Organization: Saint Patrick School</div>
                             <div>Program: FLL Challenge</div>
                             <div>Location: Chatham, NJ, USA</div>
-                            <div>Season: UNEARTHED™ (2025 - 2026)</div>
+                            <div>Season: 2026–2027</div>
                         </div>
                         <p class="mt-4 text-sm italic">
-                            For questions about the FLL Cyberlions, please email: <a href="mailto:rossg10@icloud.com" class="text-sky-600 hover:underline">rossg10@icloud.com</a>
+                            For questions about our FLL teams, please email: <a href="mailto:gregr@morriscatholic.org" class="text-sky-600 hover:underline">gregr@morriscatholic.org</a>
                         </p>
                     </div>
                 </div>
@@ -650,18 +478,41 @@
                     <li class="mb-2"><strong>Enriching Educational Experiences:</strong> We provide hands-on learning experiences that extend beyond the classroom.</li>
                     <li class="mb-2"><strong>Community Outreach:</strong> Your support enables us to engage with local schools and communities, spreading the excitement of STEM.</li>
                 </ul>
-                <h3 class="text-2xl font-semibold text-blue-700 mb-3">How You Can Help</h3>
-                <div class="flex justify-center mb-6">
+                <h3 class="text-2xl font-semibold text-blue-700 mb-4">Sponsorship Levels</h3>
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-blue-50 rounded-lg shadow-sm p-6 border-t-4 border-sky-500">
+                        <p class="text-sm uppercase tracking-wide text-gray-500">Supporter</p>
+                        <p class="text-3xl font-extrabold text-blue-800 mb-3">$1,000</p>
+                        <p class="mb-3">Your logo on our website and in our competition pit.</p>
+                        <p class="text-sm text-gray-600">Covers a full set of competition batteries.</p>
+                    </div>
+                    <div class="bg-blue-50 rounded-lg shadow-sm p-6 border-t-4 border-blue-700">
+                        <p class="text-sm uppercase tracking-wide text-gray-500">Partner</p>
+                        <p class="text-3xl font-extrabold text-blue-800 mb-3">$2,500</p>
+                        <p class="mb-3">Everything above, plus your logo on the robot and team shirts, and a thank-you on our social media.</p>
+                        <p class="text-sm text-gray-600">Covers our new control system and a season of spare parts.</p>
+                    </div>
+                    <div class="bg-blue-800 text-white rounded-lg shadow-md p-6 border-t-4 border-yellow-400">
+                        <p class="text-sm uppercase tracking-wide text-blue-200">Title Sponsor</p>
+                        <p class="text-3xl font-extrabold mb-3">$5,000+</p>
+                        <p class="mb-3">Everything above, plus the largest logo on the robot, a mention at events, and a student visit or virtual robot demo for your team.</p>
+                        <p class="text-sm text-blue-200">Covers an event registration and our robot's core build.</p>
+                    </div>
+                </div>
+                <p class="text-center text-gray-600 mb-6">Every gift helps, at any level. Donations go through Morris Catholic High School.</p>
+                <div class="flex justify-center mb-8">
                     <div class="bg-blue-50 p-6 rounded-lg shadow-sm text-center w-full max-w-xl">
                         <h4 class="text-xl font-bold text-blue-800 mb-2">Become a Sponsor</h4>
                         <p class="mb-4">
-                            We welcome corporate and individual sponsors. Learn about our sponsorship tiers and the benefits of partnering with FRC 7045.
+                            Fill out our short form and a team mentor will follow up, or email <a href="mailto:robotics@morriscatholic.org" class="text-sky-600 hover:underline">robotics@morriscatholic.org</a>.
                         </p>
                         <a href="https://forms.gle/crhtoJAkBTko2bpg6" target="_blank" class="bg-sky-500 hover:bg-sky-600 text-white font-bold py-2 px-4 rounded-full shadow-lg transition duration-300">
                             Sponsor Us
                         </a>
                     </div>
                 </div>
+                <h3 class="text-2xl font-semibold text-blue-700 mb-3">Thank You to Our Sponsors</h3>
+                <p class="mb-4">We're grateful to <strong>Picatinny Arsenal</strong> and to the families and alumni whose support keeps FRC 7045 building.</p>
             </div>
         </section>
     </main>
@@ -689,7 +540,7 @@
                 </a>
             </div>
         </div>
-        <p class="text-sm mt-4">&copy; 2025 FRC 7045. All rights reserved.</p>
+        <p class="text-sm mt-4">&copy; 2026 FRC 7045. All rights reserved.</p>
     </footer>
 
 <script>
@@ -725,13 +576,13 @@
 
   function updateCountdown() {
   const now    = new Date();
-  const target = new Date('2026-01-10T00:00:00');  // Updated to January 10th
+  const target = new Date('2027-01-09T12:00:00-05:00');  // 2027 kickoff, noon Eastern
   const diff   = target - now;
   const el     = document.getElementById('countdown-timer');
   if (!el) return;
 
   if (diff <= 0) {
-    el.textContent = 'Kick Off!';
+    el.textContent = 'Build season is on!';
     return;
   }
 
