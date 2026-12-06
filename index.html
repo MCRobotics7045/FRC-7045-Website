@@ -113,9 +113,9 @@
         <div class="container mx-auto flex justify-between items-center px-4">
             <a href="#" onclick="showPage('home'); return false;" class="flex items-center space-x-3 group">
                 <img 
-                    src="images/mc-only.png" 
-                    alt="MC Logo" 
-                    class="w-12 md:w-16 h-12 md:h-16 object-contain"
+                    src="images/7045-logo-spinning.gif" 
+                    alt="FRC 7045 logo" 
+                    class="h-12 md:h-16 w-auto rounded-md"
                 />
     
                 <h1 class="text-3xl md:text-4xl font-bold text-white group-hover:text-sky-300 transition duration-300 whitespace-nowrap">
@@ -587,12 +587,23 @@
 
 
   const contentSections = document.querySelectorAll('.content-section');
-  window.showPage = pageId => {
+  window.showPage = (pageId, updateHash = true) => {
     contentSections.forEach(s => s.classList.remove('active'));
     const target = document.getElementById(`${pageId}-page`);
     if (target) target.classList.add('active');
+    if (updateHash) {
+      history.replaceState(null, '', pageId === 'home' ? location.pathname : `#${pageId}`);
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
+
+  // Open the right section from a link like ...#fundraiser; anything else shows Home
+  const openFromHash = () => {
+    const id = location.hash.slice(1);
+    if (id && document.getElementById(`${id}-page`)) showPage(id, false);
+    else showPage('home', false);
+  };
+  window.addEventListener('hashchange', openFromHash);
 
 
   function updateCountdown() {
@@ -616,7 +627,7 @@
 }
   // ─── Initialize ───
   document.addEventListener('DOMContentLoaded', () => {
-    window.showPage('home');        // show home on load
+    openFromHash();                 // show the linked section, or Home
     updateCountdown();              // one tick immediately
     setInterval(updateCountdown, 1000);
   });
